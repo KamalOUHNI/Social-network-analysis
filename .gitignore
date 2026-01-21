@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+
+# Data
+*.pkl
+*.csv
+data/*.png
+data/*.pdf
+
+# Logs
+*.log
+airflow/logs/
+
+# Docker
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+tmp/
+temp/
+*.tmp
+.ipynb_checkpoints/
+
+# Spark
+*checkpoint*/
+derby.log
+metastore_db/
+spark-warehouse/
