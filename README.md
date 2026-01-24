@@ -28,20 +28,20 @@ Système Big Data complet pour analyser en temps réel les discussions Reddit su
 ## 🏗️ Architecture
 
 ```
-Reddit API
-    ↓
-Kafka Topics
-    ↓
-Spark Streaming (PySpark)
-    ↓
-MongoDB (reddit_db)
-    ↓
-┌─────┴─────┬──────────┬──────────┐
-│           │          │          │
-Sentiment  Topic    Network   Training
-Analysis   Model    Analysis  (training_db)
-│           │          │          │
-└───────────┴──────────┴──────────┘
+       Reddit API
+            ↓
+       Kafka Topics
+            ↓
+ Spark Streaming (PySpark)
+            ↓
+    MongoDB (reddit_db)
+            ↓
+┌─────┴─────┬──────────┐
+│           │          │
+Sentiment  Topic    Network
+Analysis   Model    Analysis
+│           │          │
+└───────────┴──────────┘
              ↓
       Streamlit Dashboard
              ↑
@@ -133,7 +133,6 @@ reddit-bigdata-project/
 │   └── dags/
 │       └── reddit_dag.py       # DAG orchestration
 ├── data/                       # Modèles et visualisations
-├── COMMANDES.txt               # Instructions détaillées
 └── README.md
 ```
 
@@ -225,4 +224,4 @@ Ce projet démontre la maîtrise de :
 
 ---
 
-**Projet Big Data fonctionnel et optimisé** 
+**Projet Big Data** 
